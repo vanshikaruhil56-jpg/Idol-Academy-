@@ -96,7 +96,8 @@ async function callGeminiMentor({
   jsonSchema = null,
   inlineAttachments = [],
 }) {
-  const apiKey = import.meta.env.VITE_GEMINI_API_KEY || "";
+  const apiKey = import.meta.env.VITE_GEMINI_API_KEY || "AQ.Ab8RN6JUeMAWTnZjxZqCydRKr2s0MIoJcU0ro84BBsqT6ShFCg
+";
   const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
 
   const userParts = [{ text: userPrompt }];
