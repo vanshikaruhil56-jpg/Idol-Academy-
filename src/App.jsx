@@ -74,8 +74,14 @@ import {
 // ============================================================================
 // FIREBASE INITIALIZATION (STRICT ENVIRONMENT BINDING)
 // ============================================================================
-const firebaseConfig = JSON.parse(import.meta.env.VITE_FIREBASE_CONFIG || '{}');
-
+const firebaseConfig = {
+  apiKey: "AIzaSyDM7JiS7jMCUc6FrZqZWPB5NEcnfekiFZQ",
+  authDomain: "idol-academy.firebaseapp.com",
+  projectId: "idol-academy",
+  storageBucket: "idol-academy.firebasestorage.app",
+  messagingSenderId: "801262102283",
+  appId: "1:801262102283:web:83e268b4619af82cc5640e"
+};
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
